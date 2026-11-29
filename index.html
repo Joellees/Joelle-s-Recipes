@@ -1041,6 +1041,43 @@
         ],
       },
 
+      'banana-choc-chip-bread': {
+        name: 'Banana Chocolate Chip Bread',
+        emoji: '🍌',
+        summary: 'Honey-sweetened banana bread loaded with milk chocolate chips.',
+        defaultServings: 15,
+        servingLabel: 'slice',
+        servingLabelPlural: 'slices',
+        scale: 'normal',
+        customScale: [1, 2, 4, 6, 8, 10, 12, 15, 20, 30],
+        ingredients: [
+          { id: 'banana',  amount: 2.75, unit: 'cups', metric: 325, metricUnit: 'g',  name: 'very ripe mashed banana (~3 medium or 4 small)' },
+          { id: 'honey',   amount: 0.5,  unit: 'cup',  metric: 183, metricUnit: 'g',  name: 'honey' },
+          { id: 'sugar',   amount: 0.333,unit: 'cup',  metric: 75,  metricUnit: 'g',  name: 'sugar (or 4 tbsp stevia)' },
+          { id: 'vanilla', amount: 1.5,  unit: 'tsp',  metric: 7,   metricUnit: 'ml', name: 'vanilla extract' },
+          { id: 'eggs',    amount: 2,    unit: '',     metric: null, metricUnit: '',   name: 'eggs' },
+          { id: 'oil',     amount: 3,    unit: 'tbsp', metric: 45,  metricUnit: 'ml', name: 'olive oil' },
+          { id: 'flour',   amount: 2,    unit: 'cups', metric: 250, metricUnit: 'g',  name: 'all-purpose flour' },
+          { id: 'bsoda',   amount: 1.5,  unit: 'tsp',  metric: 7,   metricUnit: 'g',  name: 'baking soda' },
+          { id: 'cinn',    amount: 0.5,  unit: 'tsp',  metric: 1.5, metricUnit: 'g',  name: 'cinnamon' },
+          { id: 'salt',    amount: 0.25, unit: 'tsp',  metric: 1.5, metricUnit: 'g',  name: 'salt' },
+          { id: 'nutmeg',  amount: 0.25, unit: 'tsp',  metric: 0.5, metricUnit: 'g',  name: 'nutmeg (optional)' },
+          { id: 'choc',    amount: 7.5,  unit: 'oz',   metric: 214, metricUnit: 'g',  name: 'Hershey\'s milk chocolate chips' },
+        ],
+        method: [
+          'Preheat oven to 175°C. Line a large loaf tin with parchment.',
+          'Mash {banana} very well — the blacker the better.',
+          'Add {honey}, {sugar}, {vanilla} and {eggs}. Whisk until combined.',
+          'Stir in {oil} until smooth.',
+          'Fold in {flour}, {bsoda}, {cinn}, {salt} and {nutmeg} until just combined — do not overmix.',
+          'Fold in half the {choc}.',
+          'Pour into lined loaf tin, smooth the top and scatter the remaining chocolate chips on top.',
+          'Bake at 175°C for 55–65 minutes until a toothpick comes out with moist crumbs. Check every 10 minutes if not ready.',
+          'Cool in tin 15 minutes, then transfer to a wire rack. Best sliced once fully cool.',
+        ],
+        nutrition: { caloriesPerServing: 261, macros: { protein: 4.2, fat: 11.8, carbs: 37.8 } },
+      },
+
       'date-cake': {
         name: 'Date Cake',
         emoji: '🌴',
@@ -1381,7 +1418,7 @@
     // Order that appears on the home page.
     // 'high-protein-potato-buns' deliberately omitted — reachable via the
     // alternate-version button on potato-buns, not the home grid.
-    const BAKING_RECIPE_SLUGS = ['normal-bread', 'chocolate-chip-bites', 'fudgy-brownies', 'date-cake', 'manousheh-flatbread', 'potato-buns', 'keto-sandwich-loaf'];
+    const BAKING_RECIPE_SLUGS = ['normal-bread', 'chocolate-chip-bites', 'fudgy-brownies', 'banana-choc-chip-bread', 'date-cake', 'manousheh-flatbread', 'potato-buns', 'keto-sandwich-loaf'];
     const COOKING_RECIPE_SLUGS = ['sesame-chicken-bowl', 'tomato-sauce', 'green-goddess-salad', 'lasagna'];
 
     function addHomeRecipeSlug(slug, category) {
